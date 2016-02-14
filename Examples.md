@@ -1,4 +1,4 @@
-# Examples
+# Dive into the examples
 
 The examples presented here are in the order of their published date and isn't necessarily meant to be read in this order. Feel free to explore them in whichever order you like, as long as you understand the concepts. If you feel there is any concept that is required and not explored within the examples, refer to the most comprehensive documentation provided on [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript), maintained by awesome community members. 
 
